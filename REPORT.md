@@ -1,4 +1,4 @@
-# Report Giornaliero – 03/12/2026 22:05 CET
+# Report Giornaliero – 04/12/2026 11:44 CET
 
 ## Riepilogo rapido
 - Valore portafoglio: **112.64 USD**
@@ -11,23 +11,22 @@
 ## Analisi AI
 
 ### Stato portafoglio
-- **Valore totale:** 112.64 USD (partenza 110 USD ≈ 100 EUR)
-- **Cash totale:** 70.00 USD | **Cash investibile (riserva 10% rispettata):** 58.74 USD
-- **Posizioni aperte:** 1 / 3 max
-- **Limite per singolo titolo:** 40% del capitale (45.06 USD)
-- **Posizione attiva:**
-  - **TSLA:** Qty 0.100376 | Prezzo medio: 398.5 USD | Prezzo attuale: 424.76 USD | P&L: +2.64 USD (+6.6%)
-  - *Controllo Stop Loss / Take Profit:* Non ha ancora raggiunto lo stop loss (8%: ~366.62 USD) né il take profit (18%: ~470.23 USD). La posizione rimane aperta.
+- **Valore totale:** 112.64 USD
+- **Cash disponibile (con riserva 10%):** 58.74 USD (Cash totale: 70.00 USD)
+- **Posizioni aperte:** 1 / 3 max (TSLA)
+- **Limite per singolo titolo:** 45.06 USD (40% del capitale)
+- **Posizione TSLA:** Qty 0.100376 | Prezzo medio: 398.50 USD | Prezzo attuale: 424.76 USD | P&L: +2.64 USD (+6.6%). La posizione non ha ancora raggiunto né lo stop loss (-8%) né il take profit (+18%).
 
 ### Analisi mercati
-Il mercato mostra dinamiche miste con un focus sul momentum per alcuni titoli tecnologici e di cybersecurity. 
-- **CRWD** brilla con un forte momentum settimanale (+29.8%), un RSI sano a 65.3 e un prezzo salito sopra sia la MA20 (227.61) che la MA50 (244.26), posizionandosi a solo -2.6% dai massimi a 6 mesi.
-- **NVDA** evidenzia una forte debolezza mensile (-27.0%) e un RSI a 39.3, trovandosi ben sotto la MA50 (196.12).
-- Molti altri titoli tecnologici (es. MSFT, ARM, MSTR) mostrano cali marcati a 1 mese e prezzi ampiamente inferiori alla MA50, sconsigliando ingressi impulsivi vista l'alta volatilità.
+Il mercato mostra dinamiche miste con diversi titoli in ripresa a breve termine ma ancora sotto la media mobile a 50 giorni (MA50). Tra i titoli monitorati che rispettano una logica di momentum con volatilità controllata:
+- **CRWD** mostra un forte impulso rialzista (+13.5% in 1g, +29.8% in 1s), con prezzo sopra la MA20 (227.61) e la MA50 (244.26) a 271.62 USD, e un RSI di 65.3 (quindi inferiore alla soglia di guardia di 75).
+- **TSLA** (già in portafoglio) continua il suo trend positivo, sopra MA20 e MA50, con RSI a 62.7.
+- Altri titoli come **NVDA** (-37.0% dai massimi, RSI 39.3) e **MSFT** / **MSTR** mostrano debolezza o ipervenduto marcato, non adatti a strategie di puro momentum in questo momento.
 
 ### Consigli
-- **NON FARE NULLA.**
-- Nonostante la forte spinta di CRWD, il capitale investibile disponibile (58.74 USD) e il limite massimo per singolo titolo (45.06 USD) impongono una gestione del rischio molto stretta. Non ci sono altre operazioni con un setup di momentum a bassa volatilità complessiva che giustifichino l'apertura di una seconda posizione in questo momento.
+- **NON FARE NULLA** (Mantenere la posizione attuale su TSLA e attendere). 
+- Nonostante CRWD mostri un ottimo momentum, il capitale investibile (58.74 USD) e il limite per singolo titolo (45.06 USD) non consentono un'allocazione sufficientemente flessibile senza compromettere il risk management, e la volatilità annua del titolo è elevata (88.1%). 
+- Si consiglia di monitorare TSLA per un eventuale avvicinamento al take profit teorico.
 
 ### Confidenza
 4/10
