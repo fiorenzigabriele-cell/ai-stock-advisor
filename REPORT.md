@@ -1,8 +1,8 @@
-# Report Giornaliero – 05/12/2026 03:59 CET
+# Report Giornaliero – 08/12/2026 08:13 CET
 
 ## Riepilogo rapido
-- Valore portafoglio: **111.22 USD**
-- P&L da inizio: 🟢 **+1.22 USD (+1.11%)**
+- Valore portafoglio: **106.95 USD**
+- P&L da inizio: 🔴 **-3.05 USD (-2.77%)**
 - Cash disponibile: 70.00 USD
 - Posizioni aperte: 1 / 3
 
@@ -11,20 +11,22 @@
 ## Analisi AI
 
 ### Stato portafoglio
-- **Valore totale:** 111.22 USD (Cash: 70.00 USD, di cui investibili 58.88 USD).
-- **Posizioni aperte:** 1 su max 3 (TSLA: P&L +1.22 USD / +3.0%). Lo stop loss teorico (8% sotto il prezzo medio di 398.5) è a 366.62 USD, mentre il take profit (18%) è a 470.23 USD; nessuno dei due livelli è stato raggiunto.
-- **Limiti rispettati:** Il capitale investibile rispetta la riserva del 10% e il limite massimo per singolo titolo (44.49 USD).
+- **Valore totale:** 106.95 USD
+- **Cash disponibile (con riserva 10%):** 59.30 USD
+- **Posizioni aperte:** 1 / 3 (TSLA: qty 0.100376, prezzo medio 398.5, attuale 368.12, P&L -3.05 USD / -7.6%)
+- **Limite per singolo titolo:** 42.78 USD (40% del capitale)
+- **Controllo Stop Loss / Take Profit:** TSLA è a -7.6%, non ha ancora raggiunto lo stop loss dell'8% e il take profit del 18%.
 
 ### Analisi mercati
-Il mercato mostra una fase di forte pressione ribassista su diversi titoli tecnologici, con cali giornalieri marcati (es. ARM -10.2%, MSTR -9.2%, NVDA -7.8%) e molti asset scambiati al di sotto della media mobile a 50 giorni (MA50). Tuttavia, emergono opportunità di momentum con volatilità controllata su titoli che mostrano forza relativa e trend di breve periodo positivi sopra le medie mobili. In particolare, **CRWD** (CrowdStrike) mostra un forte slancio settimanale (+23.1%), un RSI a 63.1 (lontano dall'ipercomprato) e prezzi al di sopra sia della MA20 (230.11) che della MA50 (244.42), pur trovandosi a solo -4.1% dai massimi a 6 mesi.
+Il mercato mostra una fase di debolezza diffusa: la quasi totalità dei titoli monitorati (tranne AAPL e CRWD) scambia sotto la propria media mobile a 50 giorni (MA50), segnalando un trend di medio periodo ribassista. Si registrano forti cali giornalieri e settimanali su titoli ad alta volatilità come MSTR (-18.2% in una settimana, RSI 25.7) e NVDA (-14.1% in una settimana, RSI 31.9). Tra i pochi elementi di stabilità tecnica, Apple (AAPL) e CrowdStrike (CRWD) si mantengono al di sopra della MA50 con RSI neutri intorno a 50-53, mentre titoli come MSTR e NVDA presentano condizioni di forte ipervenduto ma con trend di fondo marcatamente negativi.
 
 ### Consigli
-- **COMPRA CRWD (CrowdStrike Holdings, Inc.)**: Importo 40.00 USD (circa 0.15 quote), basato sul prezzo di riferimento di 267.31 USD. Il titolo mostra un eccellente momentum a 1 settimana (+23.1%) e un RSI sano a 63.1, rimanendo al di sopra della MA20 e della MA50.
-  - **Stop Loss:** 245.93 USD (-8%)
-  - **Take Profit:** 315.43 USD (+18%)
+- **NON FARE NULLA.**
+- La posizione aperta su TSLA è vicina allo stop loss dell'8%; è opportuno monitorarla attentamente senza esporsi ulteriormente sul titolo.
+- Il contesto generale vede la maggioranza dei titoli sotto la MA50 e con volatilità elevata; in ottica di risk management stretto e data la mancanza di configurazioni di momentum a favore di trend consolidati, non ci sono le condizioni per aprire nuove posizioni.
 
 ### Confidenza
-6/10
+3/10
 
 ---
 
