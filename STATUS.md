@@ -1,20 +1,16 @@
-# Stato Portafoglio – 12/12/2026 12:18 CET
+# Stato Portafoglio – 15/12/2026 16:34 CET
 
-**Valore totale:** 105.05 USD
+**Valore totale:** 107.17 USD
 **Cash:** 70.00 USD
-**Valore posizioni:** 35.05 USD
-**P&L totale:** 🔴 -4.95 USD (-4.50%)
+**Valore posizioni:** 37.17 USD
+**P&L totale:** 🔴 -2.83 USD (-2.57%)
 **Posizioni aperte:** 1 / 3
-
-## ⚠️ Alert rischio
-
-- 🔴 **TSLA**: -12.4% → stop loss (-8%) raggiunto. Valuta di chiudere (Actions → Paper Trade → sell TSLA).
 
 ## Posizioni
 
 | Titolo   |      Qty |   Prezzo medio |   Prezzo attuale |   Valore |   P&L | P&L %   |
 |----------|----------|----------------|------------------|----------|-------|---------|
-| TSLA     | 0.100376 |          398.5 |           349.17 |    35.05 | -4.95 | -12.4%  |
+| TSLA     | 0.100376 |          398.5 |           370.35 |    37.17 | -2.83 | -7.1%   |
 
 ---
 *Aggiornato automaticamente dal bot AI Stock Advisor*

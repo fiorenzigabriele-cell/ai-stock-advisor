@@ -1,39 +1,34 @@
-# Report Giornaliero – 12/12/2026 12:18 CET
+# Report Giornaliero – 15/12/2026 16:34 CET
 
 ## Riepilogo rapido
-- Valore portafoglio: **105.05 USD**
-- P&L da inizio: 🔴 **-4.95 USD (-4.50%)**
+- Valore portafoglio: **107.17 USD**
+- P&L da inizio: 🔴 **-2.83 USD (-2.57%)**
 - Cash disponibile: 70.00 USD
 - Posizioni aperte: 1 / 3
-
----
-
-## ⚠️ Alert rischio
-- 🔴 **TSLA**: -12.4% → stop loss (-8%) raggiunto. Valuta di chiudere (Actions → Paper Trade → sell TSLA).
 
 ---
 
 ## Analisi AI
 
 ### Stato portafoglio
-- **Valore totale:** 105.05 USD
-- **Cash disponibile:** 70.00 USD (investibile rispettando la riserva: 59.49 USD)
-- **Posizioni aperte:** 1 su un massimo di 3 (TSLA)
-- **Limite per singolo titolo:** 42.02 USD (40% del capitale)
-- **Posizione TSLA:** Qty 0.100376, prezzo medio 398.5 USD, prezzo attuale 349.17 USD, P&L -4.95 USD (-12.4%). 
-  *Nota sullo stop loss:* Avendo toccato -12.4%, la posizione ha superato la soglia dello stop loss teorico dell'8%. Poiché non viene eseguita alcuna azione automatica nel paper trading, la situazione richiede una valutazione manuale sulla chiusura.
+- **Valore totale:** 107.17 USD
+- **Cash disponibile (investibile):** 59.28 USD (rispettando la riserva del 10%)
+- **Posizioni aperte:** 1 / 3 max (TSLA)
+- **Limite per singolo titolo:** 42.87 USD (40% del capitale)
+- **Posizione TSLA:** Quantità 0.100376, Prezzo medio 398.5 USD, Prezzo attuale 370.35 USD, P&L -2.83 USD (-7.1%). Lo stop loss del 8% è fissato a circa 366.62 USD; la posizione è vicina alla soglia di stop loss ma non l'ha ancora raggiunta.
 
 ### Analisi mercati
-La maggior parte dei titoli monitorati si trova in una fase correttiva, scambiando sotto la propria media mobile a 50 giorni (MA50), segnale di un trend di medio periodo debole. 
-- I titoli azionari forti a breve termine come **META** e **AVGO** mostrano rialzi consistenti nell'ultima settimana e scambiano sopra la MA50, ma **META** ha un RSI di 62.5 (in avvicinamento a zone di attenzione) e **AVGO** è a 57.4.
-- Diversi titoli mostrano condizioni di ipervenduto o debolezza marcata (es. **MSTR** con RSI a 27.3 e **MSFT** a 31.9), ma la distanza dalla MA50 e l'alta volatilità annua rendono un ingresso prematuro secondo la strategia di momentum con volatilità controllata.
+Il mercato mostra una fase di debolezza diffusa, con la maggior parte dei titoli scambiati al di sotto delle rispettive medie mobili a 50 giorni (MA50). Tuttavia, emergono alcune opportunità interessanti per la nostra strategia di momentum con volatilità controllata:
+- **AVGO** e **META** sono gli unici titoli con prezzo superiore sia alla MA20 che alla MA50, mostrando una relativa forza nell'ultimo mese (+1.7% e +4.2%) e RSI in zona neutrale-rialzista (57.8 e 56.6).
+- **NVDA** si trova in forte ipervenduto con un RSI a 30.1 e un calo mensile del 25.7%, ma la volatilità è estremamente alta (136.5%) e il prezzo è nettamente sotto la MA50.
+- **MSTR** registra la situazione più critica con un RSI a 26.0 e un crollo del 48.6% nell'ultimo mese.
 
 ### Consigli
-- **NON FARE NULLA** riguardo a nuovi acquisti. Con un capitale molto limitato e la necessità di mantenere un risk management stretto, nessuno dei titoli analizzati presenta al momento un setup di momentum pulito con confidenza sufficiente (supportato da trend sopra la MA50 e RSI equilibrato) per giustificare l'apertura di una seconda posizione.
-- Si consiglia di valutare manualmente la chiusura o la riduzione della posizione esistente su **TSLA**, poiché la perdita attuale (-12.4%) ha superato la soglia di stop loss dell'8%.
+- **NON FARE NULLA** sulle posizioni esistenti (monitorare attentamente TSLA per l'eventuale attivazione dello stop loss a 366.62 USD).
+- **NON FARE NULLA** per nuovi acquisti: nonostante la forza relativa di AVGO e META, la confidenza complessiva non raggiunge la soglia minima richiesta a causa del contesto di mercato prevalentemente ribassista rispetto alle medie mobili.
 
 ### Confidenza
-3/10
+4/10
 
 ---
 
