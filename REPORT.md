@@ -1,38 +1,29 @@
-# Report Giornaliero – 17/12/2026 02:53 CET
+# Report Giornaliero – 18/12/2026 01:53 CET
 
 ## Riepilogo rapido
-- Valore portafoglio: **106.76 USD**
-- P&L da inizio: 🔴 **-3.24 USD (-2.95%)**
+- Valore portafoglio: **107.74 USD**
+- P&L da inizio: 🔴 **-2.26 USD (-2.05%)**
 - Cash disponibile: 70.00 USD
 - Posizioni aperte: 1 / 3
-
----
-
-## ⚠️ Alert rischio
-- 🔴 **TSLA**: -8.1% → stop loss (-8%) raggiunto. Valuta di chiudere (Actions → Paper Trade → sell TSLA).
 
 ---
 
 ## Analisi AI
 
 ### Stato portafoglio
-- **Valore totale:** 106.76 USD
-- **Cash disponibile (con riserva 10%):** 59.32 USD (Cash totale: 70.00 USD)
-- **Posizioni aperte:** 1 / 3 (TSLA: valore attuale circa 36.78 USD, P&L -3.24 USD / -8.1%)
-- **Limite per singolo titolo:** 42.70 USD
+- **Valore totale:** 107.74 USD (Cash: 70.00 USD, di cui investibili 59.23 USD rispettando la riserva del 10%).
+- **Posizioni aperte:** 1 su un massimo di 3 (TSLA: -5.6%, P&L -2.26 USD, non ha ancora raggiunto lo stop loss dell'8% fissato a circa 366.6 USD).
+- **Limiti:** Importo massimo per singolo titolo 43.10 USD (40% del capitale).
 
 ### Analisi mercati
-Il mercato mostra una fase di debolezza diffusa, con la maggior parte dei titoli monitorati (tra cui TSLA, NVDA, AMD, SMCI, MSFT, GOOGL) scambiati al di sotto della propria media mobile a 50 giorni (MA50). 
-Si segnalano diverse situazioni di ipervenduto tecnico (RSI molto basso, ad esempio MSFT a 27.8, NVDA a 29.5, MSTR a 25.8), ma la forte volatilità e il trend negativo a breve termine (1 mese) impongono estrema cautela. 
-Tra i pochi titoli che mostrano una tenuta migliore sopra la MA50 troviamo AVGO e META, sebbene non presentino configurazioni di momentum d'acquisto ideali secondo i nostri criteri restrittivi. 
-La posizione aperta su TSLA si trova a -8.1%, vicina alla soglia critica dello stop loss fissato all'8%.
+La seduta mostra un rimbalzo diffuso nel settore tecnologico e growth, con forti rialzi giornalieri (es. ARM +12.8%, NVDA +11.8%, AMD +11.6%). Tuttavia, diversi titoli restano in tendenza ribassista di medio periodo trovandosi sotto la media mobile a 50 giorni (MA50), come NVDA, TSLA, MSFT e MSTR. I titoli più forti che confermano un momentum positivo sopra la MA20 e la MA50 includono PLTR, AVGO, META, AMZN e CRWD, sebbene alcuni mostrino RSI in zona di moderato ipercomprato (es. AVGO a 67.0).
 
 ### Consigli
-- **Monitoraggio TSLA:** La posizione su TSLA è in perdita dell'8.1%, toccando la soglia limite dello stop loss (8%). Si consiglia di valutare la chiusura manuale della posizione per preservare il capitale residuo, data la debolezza del titolo (prezzo sotto MA20 e MA50).
-- **NON FARE NULLA:** Con un capitale ridotto e un mercato prevalentemente ribassista con molti titoli sotto la MA50, non ci sono le condizioni di confidenza minima (almeno 6/10) per aprire nuove posizioni. 
+- **NON FARE NULLA**
+- La posizione attuale su TSLA è in perdita ma non ha toccato lo stop loss; il capitale libero investibile (59.23 USD) permette al massimo un nuovo acquisto, ma con il limite stringente di 43.10 USD per titolo e la necessità di filtrare la volatilità elevata (molti titoli tech hanno volatilità annua superiore al 100% e non soddisfano pienamente i criteri di controllo del rischio). Si preferisce attendere configurazioni tecniche più stabili.
 
 ### Confidenza
-3/10
+4/10
 
 ---
 
