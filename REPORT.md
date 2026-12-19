@@ -1,8 +1,8 @@
-# Report Giornaliero – 18/12/2026 01:53 CET
+# Report Giornaliero – 19/12/2026 01:46 CET
 
 ## Riepilogo rapido
-- Valore portafoglio: **107.74 USD**
-- P&L da inizio: 🔴 **-2.26 USD (-2.05%)**
+- Valore portafoglio: **109.48 USD**
+- P&L da inizio: 🔴 **-0.52 USD (-0.47%)**
 - Cash disponibile: 70.00 USD
 - Posizioni aperte: 1 / 3
 
@@ -11,16 +11,18 @@
 ## Analisi AI
 
 ### Stato portafoglio
-- **Valore totale:** 107.74 USD (Cash: 70.00 USD, di cui investibili 59.23 USD rispettando la riserva del 10%).
-- **Posizioni aperte:** 1 su un massimo di 3 (TSLA: -5.6%, P&L -2.26 USD, non ha ancora raggiunto lo stop loss dell'8% fissato a circa 366.6 USD).
-- **Limiti:** Importo massimo per singolo titolo 43.10 USD (40% del capitale).
+- **Valore totale:** 109.48 USD
+- **Cash disponibile:** 70.00 USD (Cash investibile rispettando la riserva del 10%: 59.05 USD)
+- **Posizioni aperte:** 1 su un massimo di 3 (TSLA: P&L -0.52 USD / -1.3%, nessuna attivazione di stop loss all'8% o take profit al 18%).
+- **Limiti:** Importo massimo per singolo titolo 43.79 USD.
 
 ### Analisi mercati
-La seduta mostra un rimbalzo diffuso nel settore tecnologico e growth, con forti rialzi giornalieri (es. ARM +12.8%, NVDA +11.8%, AMD +11.6%). Tuttavia, diversi titoli restano in tendenza ribassista di medio periodo trovandosi sotto la media mobile a 50 giorni (MA50), come NVDA, TSLA, MSFT e MSTR. I titoli più forti che confermano un momentum positivo sopra la MA20 e la MA50 includono PLTR, AVGO, META, AMZN e CRWD, sebbene alcuni mostrino RSI in zona di moderato ipercomprato (es. AVGO a 67.0).
+Il mercato mostra una ripresa diffusa a breve termine (ottime performance a 1 settimana per titoli come AMD, ARM, SMCI e CRWD), ma permangono divergenze tecniche rilevanti rispetto alla media mobile a 50 giorni (MA50). Titoli come NVDA, SMCI, AAPL, MSFT, GOOGL, SNOW e MSTR si trovano ancora al di sotto della MA50, evidenziando una fase di debolezza di medio periodo o correzioni marcate dai massimi (es. MSTR a -64.9%, NVDA a -40.9%). 
+Al contrario, TSLA, AMD, PLTR, AVGO, META, AMZN, ARM e CRWD scambiano sopra la rispettiva MA50. Tra questi, PLTR (RSI 67.6) e AVGO (RSI 67.5) si avvicinano a zone di moderato ipercomprato, mentre AMZN mostra parametri equilibrati con volatilità ridotta (35.8%) e trend sopra la MA20 e la MA50.
 
 ### Consigli
-- **NON FARE NULLA**
-- La posizione attuale su TSLA è in perdita ma non ha toccato lo stop loss; il capitale libero investibile (59.23 USD) permette al massimo un nuovo acquisto, ma con il limite stringente di 43.10 USD per titolo e la necessità di filtrare la volatilità elevata (molti titoli tech hanno volatilità annua superiore al 100% e non soddisfano pienamente i criteri di controllo del rischio). Si preferisce attendere configurazioni tecniche più stabili.
+- Mantenere la posizione attuale su **TSLA**, che si muove regolarmente sopra la MA50 senza aver toccato i livelli di stop loss o take profit.
+- **NON FARE NULLA** per quanto riguarda l'apertura di nuove posizioni in questo momento: pur essendoci trend rialzistici settimanali, nessuno dei titoli disponibili presenta contemporaneamente la combinazione ideale di confidenza tecnica, RSI non tirato e volatilità contenuta richiesta per un risk management così stretto.
 
 ### Confidenza
 4/10
