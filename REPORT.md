@@ -1,8 +1,8 @@
-# Report Giornaliero – 19/12/2026 01:46 CET
+# Report Giornaliero – 22/12/2026 03:48 CET
 
 ## Riepilogo rapido
-- Valore portafoglio: **109.48 USD**
-- P&L da inizio: 🔴 **-0.52 USD (-0.47%)**
+- Valore portafoglio: **109.30 USD**
+- P&L da inizio: 🔴 **-0.70 USD (-0.64%)**
 - Cash disponibile: 70.00 USD
 - Posizioni aperte: 1 / 3
 
@@ -11,21 +11,18 @@
 ## Analisi AI
 
 ### Stato portafoglio
-- **Valore totale:** 109.48 USD
-- **Cash disponibile:** 70.00 USD (Cash investibile rispettando la riserva del 10%: 59.05 USD)
-- **Posizioni aperte:** 1 su un massimo di 3 (TSLA: P&L -0.52 USD / -1.3%, nessuna attivazione di stop loss all'8% o take profit al 18%).
-- **Limiti:** Importo massimo per singolo titolo 43.79 USD.
+- Valore totale: 109.30 USD (Cash: 70.00 USD, di cui investibili 59.07 USD rispettando la riserva del 10%).
+- Posizioni aperte: 1 su max 3 (TSLA: valore attuale circa 39.31 USD, P&L -0.70 USD pari a -1.8%). 
+- Limiti: Importo massimo per singolo titolo 43.72 USD. La posizione in TSLA non ha raggiunto né lo stop loss (-8%) né il take profit (+18%), quindi resta aperta.
 
 ### Analisi mercati
-Il mercato mostra una ripresa diffusa a breve termine (ottime performance a 1 settimana per titoli come AMD, ARM, SMCI e CRWD), ma permangono divergenze tecniche rilevanti rispetto alla media mobile a 50 giorni (MA50). Titoli come NVDA, SMCI, AAPL, MSFT, GOOGL, SNOW e MSTR si trovano ancora al di sotto della MA50, evidenziando una fase di debolezza di medio periodo o correzioni marcate dai massimi (es. MSTR a -64.9%, NVDA a -40.9%). 
-Al contrario, TSLA, AMD, PLTR, AVGO, META, AMZN, ARM e CRWD scambiano sopra la rispettiva MA50. Tra questi, PLTR (RSI 67.6) e AVGO (RSI 67.5) si avvicinano a zone di moderato ipercomprato, mentre AMZN mostra parametri equilibrati con volatilità ridotta (35.8%) e trend sopra la MA20 e la MA50.
+I titoli mostrano dinamiche miste con una prevalenza di momentum rialzista a 1 settimana. Nomi come AMZN, MSFT e AAPL mostrano stabilità o moderata debolezza, mentre titoli ad alta volatilità come NVDA (-40.8% dai massimi, sotto MA50) e MSTR (-65.6% dai massimi, RSI 30.6) evidenziano forti cali strutturali. I titoli più forti per trend a breve e posizione sopra le medie mobili (come AMZN, META, AVGO) presentano però RSI in zona di moderato ipercomprato (tra 60 e 70), riducendo i margini per un ingresso pulito a basso rischio.
 
 ### Consigli
-- Mantenere la posizione attuale su **TSLA**, che si muove regolarmente sopra la MA50 senza aver toccato i livelli di stop loss o take profit.
-- **NON FARE NULLA** per quanto riguarda l'apertura di nuove posizioni in questo momento: pur essendoci trend rialzistici settimanali, nessuno dei titoli disponibili presenta contemporaneamente la combinazione ideale di confidenza tecnica, RSI non tirato e volatilità contenuta richiesta per un risk management così stretto.
+- NON FARE NULLA: Nessun titolo soddisfa pienamente i criteri di sicurezza, momentum controllato e RSI moderato richiesti per un nuovo ingresso con confidenza sufficiente. Vista la volatilità elevata del paniere e il capitale ridotto, è preferibile mantenere la liquidità disponibile e monitorare l'andamento della posizione esistente su TSLA.
 
 ### Confidenza
-4/10
+3/10
 
 ---
 
