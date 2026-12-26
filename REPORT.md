@@ -1,8 +1,8 @@
-# Report Giornaliero – 25/12/2026 02:31 CET
+# Report Giornaliero – 26/12/2026 02:28 CET
 
 ## Riepilogo rapido
-- Valore portafoglio: **109.55 USD**
-- P&L da inizio: 🔴 **-0.45 USD (-0.41%)**
+- Valore portafoglio: **109.50 USD**
+- P&L da inizio: 🔴 **-0.50 USD (-0.45%)**
 - Cash disponibile: 70.00 USD
 - Posizioni aperte: 1 / 3
 
@@ -11,18 +11,28 @@
 ## Analisi AI
 
 ### Stato portafoglio
-- **Valore totale:** 109.55 USD (Cash: 70.00 USD, di cui investibili 59.05 USD rispettando la riserva del 10%).
-- **Posizioni aperte:** 1 su 3 massime consentite (TSLA: P&L -0.45 USD / -1.1%, prezzo attuale 394.02 USD, sopra la MA50 a 382.44).
-- **Limiti:** Importo massimo per singolo titolo 43.82 USD (40% del capitale). Nessuna posizione ha raggiunto lo stop loss (-8%) o il take profit (+18%).
+- **Valore totale:** 109.50 USD
+- **Cash disponibile (con riserva 10%):** 59.05 USD (su 70.00 USD totali)
+- **Posizioni aperte:** 1 / 3 max (TSLA)
+- **Posizione TSLA:** Qty 0.00376, prezzo medio 398.50, attuale 393.52, P&L -0.50 USD (-1.2%). Il prezzo si trova sopra la MA50 (382.97) e sopra la MA20 (385.50), con RSI a 55.3. Nessuno stop loss dell'8% ($366.62) né take profit del 18% ($470.23) è stato raggiunto.
 
 ### Analisi mercati
-Il mercato mostra una ripresa diffusa a 1 settimana (tutti i titoli monitorati registrano variazioni positive tra il +4.3% e il +18.9%). Molti asset tecnologici e ciclici si trovano sopra la MA20, ma permangono situazioni miste rispetto alla MA50 (es. NVDA, SMCI, AAPL, MSFT, GOOGL, ARM, SNOW, MSTR sono ancora sotto la media mobile a 50 giorni). Gli RSI sono per lo più in area neutrale o di moderato raffreddamento (tra 46 e 68), senza eccessi di ipercomprato estremo (>75), ma la volatilità rimane elevata in titoli come MSTR e AMD.
+- **NVDA e MSFT:** Rimangono deboli e scambiano sotto la rispettiva MA50 (NVDA a 141.83 vs MA50 167.02; MSFT a 466.63 vs MA50 495.15), escludendo acquisti in ottica momentum.
+- **PLTR, META, AVGO e AMZN:** Mostrano un buon trend di breve e medio periodo con prezzi stabilmente sopra MA20 e MA50, ma presentano RSI elevati (tra 63.7 e 68.8), vicini alla soglia di attenzione di 75.
+- **AMZN:** Si muove in modo sano (prezzo 274.21, sopra MA20 259.69 e MA50 257.7), con una volatilità annua contenuta al 27.1% e un RSI di 63.7, inferiore ai livelli di ipercomprato estremo visti su altri titoli tech.
 
 ### Consigli
-- **NON FARE NULLA:** La posizione attuale su TSLA è stabile e sopra la MA50, ma i margini di manovra con il cash disponibile (59.05 USD investibili e un limite per singolo titolo di 43.82 USD) uniti a una strategia basata su momentum e volatilità controllata non offrono al momento setup d'ingresso con confidenza sufficiente tra i titoli che rispettano i criteri tecnici (molti candidati forti a 1 mese come PLTR o AVGO hanno RSI vicini a 67 ma richiederebbero un'attenta valutazione che non supera la soglia minima richiesta). Si preferisce mantenere la liquidità e monitorare.
+- **NON FARE NULLA** sulla posizione esistente in TSLA, che va mantenuta in quanto rispetta i parametri tecnici senza aver toccato gli stop.
+- **COMPRA:** AMZN
+  - **Importo in USD:** 43.80 USD (limite massimo del 40% del capitale)
+  - **Quantità frazionaria approssimativa:** ~0.1597 azioni
+  - **Prezzo di riferimento:** 274.21 USD
+  - **Stop loss (8%):** 252.27 USD
+  - **Take profit (18%):** 323.57 USD
+  *Motivazione:* AMZN coniuga una solida forza di momentum a breve (rialzo settimanale e mensile) con una volatilità annua molto bassa per il settore (27.1%) e un RSI di 63.7, che evita il rischio di ipercomprato. Il prezzo è saldamente sopra le medie mobili chiave (MA20 e MA50), offrendo un profilo di rischio controllato ideale per il nostro capitale.
 
 ### Confidenza
-4/10
+6/10
 
 ---
 
